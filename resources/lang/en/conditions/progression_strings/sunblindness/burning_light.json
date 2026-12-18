@@ -1,0 +1,27 @@
+[
+    {
+        "event_id": "sunblindness_burning_light0",
+        "strings": [
+            "Despite m_c's vision clearing back up, {PRONOUN/m_c/subject} still {VERB/m_c/complain/complains} to r_c0 about how much the sun is hurting {PRONOUN/m_c/poss} eyes.",
+            "m_c is wincing everytime {PRONOUN/m_c/subject} {VERB/m_c/try/tries} to leave r_c0's den. r_c0 thinks it might be permanent burning light."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "sunblindness_burning_light1",
+        "strings": [
+            "m_c decides that the sun is evil and {PRONOUN/m_c/poss} enemy, clearly it's trying to blind {PRONOUN/m_c/object}.",
+            "While the day is too harsh for m_c, {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} happy to take up the more quiet nighttime patrols. Even if just to avoid the sun."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

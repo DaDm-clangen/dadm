@@ -1,0 +1,25 @@
+[
+    {
+        "event_id": "wrenched_claws_recurring_shock0",
+        "strings": [
+            "Ever since m_c's experience with the Twolegs, {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} told r_c0 about having recurring flashes of being in a scary place, with slippery surfaces and screaming creatures all around."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "wrenched_claws_recurring_shock1",
+        "strings": [
+            "While m_c is relieved to still be fully capable, {PRONOUN/m_c/subject} can't help but keep flinching whenever even a whisper about Twolegs is brought up."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

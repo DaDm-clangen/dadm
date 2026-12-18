@@ -1,0 +1,21 @@
+[
+    {
+        "event_id": "shutdown_overstimulation0",
+        "strings": [
+            "r_c0 has a talk with some of m_c's Clanmates about not making {PRONOUN/m_c/object} clean the dirtplace. After all, the last time they made m_c dig a new dirtplace trench, {PRONOUN/m_c/subject} had a shutdown, and we all don't want that to happen again. <b>Right?</b>"
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+              "status": "medicine cat"
+            }
+        }
+    },
+    {
+        "event_id": "shutdown_overstimulation1",
+        "strings": [
+          "The cause of m_c's shutdown is overstimulation.",
+          "The Clan realizes that in order to prevent m_c from shutting down like that again, they need to be more careful with how camp is managed."
+        ]
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "event_id": "meltdown_verbal_shutdown0",
+        "strings": [
+            "m_c stops speaking during {PRONOUN/m_c/poss} meltdown.",
+            "m_c can't speak during {PRONOUN/m_c/poss} meltdown.",
+            "m_c is so overwhelmed that {PRONOUN/m_c/subject} can no longer speak.",
+            "Words become useless when m_c is this upset."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

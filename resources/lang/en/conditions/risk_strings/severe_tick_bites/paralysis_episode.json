@@ -1,0 +1,25 @@
+[
+    {
+        "event_id": "severe_tick_bites_paralysis_episode0",
+        "strings": [
+            "r_c0 hisses as it becomes more and more clear that m_c can't even feel {PRONOUN/m_c/poss} hindquarters. Hopefully this will only be temporary."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "severe_tick_bites_paralysis_episode1",
+        "strings": [
+            "Due to the tick bites, m_c is experiencing some paralysis."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

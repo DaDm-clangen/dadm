@@ -1,0 +1,13 @@
+[
+    {
+        "event_id": "shutdown_stimming0",
+        "strings": [
+            "m_c can't stop rocking back and forth. {PRONOUN/m_c/poss/CAP} mind is too clouded to think, so instead, {PRONOUN/m_c/subject} {VERB/m_c/rock/rocks}.",
+            "m_c sways back and forth like a branch in the wind.",
+            "m_c feels like {PRONOUN/m_c/subject} can't move - apart from {PRONOUN/m_c/poss} tail tip. {PRONOUN/m_c/poss/CAP} tail tip doesn't stop moving; it doesn't stop tapping on the ground."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

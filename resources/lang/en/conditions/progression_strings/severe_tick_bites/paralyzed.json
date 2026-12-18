@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "severe_tick_bites_paralyzed0",
+        "strings": [
+            "r_c0, looking rather worried, comes over to m_c. As gently as {PRONOUN/r_c0/subject} can, {PRONOUN/r_c0/subject} {VERB/r_c0/explain/explains} to m_c that the ticks have made {PRONOUN/m_c/object} unable to walk."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "severe_tick_bites_paralyzed1",
+        "strings": [
+            "With more than a little distress, m_c keeps asking r_c0 over and over why {PRONOUN/m_c/poss} legs aren't responding.",
+            "Who knew a harmless little tick could cause this. m_c regrets how dismissive of tick bites {PRONOUN/m_c/subject} {VERB/m_c/were/was} before."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "wrenched_claws_infection0",
+        "strings": [
+            "Much to m_c's distress, {PRONOUN/m_c/poss} paw has started to get more and more sore. When {PRONOUN/m_c/subject} {VERB/m_c/go/goes} to the medicine den to complain about it, r_c0 looks quite worried and explains it might be infected."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "wrenched_claws_infection1",
+        "strings": [
+            "m_c's paws look all swollen and have begun to smell a bit around where {PRONOUN/m_c/poss} claws were pulled.",
+            "Hissing, m_c awkwardly pads {PRONOUN/m_c/poss} way over to the medicine den, {PRONOUN/m_c/poss} poor paws feeling set aflame."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

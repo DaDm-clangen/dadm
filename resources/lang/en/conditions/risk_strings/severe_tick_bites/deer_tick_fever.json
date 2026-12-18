@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "severe_tick_bites_deer_tick_fever0",
+        "strings": [
+            "r_c0 anxiously informs m_c of an unusual rash {PRONOUN/r_c0/subject} found hidden within {PRONOUN/m_c/poss} fur. Some ticks can transmit diseases, r_c0 explains, and m_c seems to be showing symptoms."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "severe_tick_bites_deer_tick_fever1",
+        "strings": [
+            "The tick on m_c was left for far too long - {PRONOUN/m_c/subject} {VERB/m_c/have/has} started to develop an unusual rash.",
+            "It's a struggle for m_c to drag {PRONOUN/m_c/self} out of {PRONOUN/m_c/poss} nest. One of {PRONOUN/m_c/poss} tick bites may have been left untreated for too long."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

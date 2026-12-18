@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "paralysis_episode_sore0",
+        "strings": [
+            "r_c0 expresses pride in m_c for all {PRONOUN/m_c/poss} effort at keeping up, but reminds {PRONOUN/m_c/object} that there isn't any shame in taking breaks to avoid this kind of soreness."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "paralysis_episode_sore1",
+        "strings": [
+            "m_c has overdone it with {PRONOUN/m_c/poss} physical exercises in eagerness to get back to walking normally.",
+            "After taking an unexpected tumble during a practice walk, m_c's feeling particularly sore today."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

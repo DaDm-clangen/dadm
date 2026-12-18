@@ -1,0 +1,12 @@
+[
+    {
+        "event_id": "healed_acute_pain0",
+        "strings": [
+            "The severe pain m_c had been experiencing is finally fading.",
+            "m_c breathes a sigh of relief, finally free of pain."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

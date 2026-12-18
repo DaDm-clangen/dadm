@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "knee_locking_head_damage0",
+        "strings": [
+            "r_c0 realizes that m_c hit {PRONOUN/m_c/poss} head rather hard when {PRONOUN/m_c/subject} fell after their knees locking."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "knee_locking_head_damage1",
+        "strings": [
+            "m_c fell when {PRONOUN/m_c/poss} knees locked up and got badly hurt.",
+            "m_c hit {PRONOUN/m_c/poss} head hard when {PRONOUN/m_c/poss} knees locked up."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

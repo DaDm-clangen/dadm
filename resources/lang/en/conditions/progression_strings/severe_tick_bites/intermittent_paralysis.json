@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "severe_tick_bites_intermittent_paralysis0",
+        "strings": [
+            "r_c0 can only reassure m_c that it's not as bad as it could be. While m_c's body may never quite work as well as it used to, with time and effort {PRONOUN/m_c/subject} will still be able to get around just as well as any other cat."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "severe_tick_bites_intermittent_paralysis1",
+        "strings": [
+            "With displeasure, m_c hisses at the verdict. While {PRONOUN/m_c/subject} can only express relief that it's not permanent, the intermittent bouts of paralysis make the future feel much less certain.",
+            "Despite recovering well from {PRONOUN/m_c/poss} tick bites, m_c feels more than a little bit wobbly and worries about lingering side effects."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

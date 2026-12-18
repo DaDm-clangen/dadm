@@ -1,0 +1,21 @@
+[
+    {
+        "event_id": "shutdown_understimulation0",
+        "strings": [
+            "r_c0 has a talk with the deputy about giving m_c more to do and a greater variety of things to do. Battle training and hunting might work well, but guarding camp for hours on end? Maybe not."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+              "status": "medicine cat"
+            }
+        }
+    },
+    {
+        "event_id": "shutdown_understimulation1",
+        "strings": [
+          "The reason that m_c has gotten quiet is because of nothing happening in camp.",
+          "There is nothing in camp that would have caused m_c to shut down due to overstimulation. Nothing. So much of nothing, that m_c's Clanmates have decided that it's because of <i>understimulation</i> that {PRONOUN/m_c/subject} shut down."
+        ]
+    }
+]

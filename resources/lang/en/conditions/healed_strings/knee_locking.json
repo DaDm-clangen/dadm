@@ -1,0 +1,12 @@
+[
+    {
+        "event_id": "healed_knee_locking0",
+        "strings": [
+            "m_c's knees are free to bend now.",
+            "m_c's knee unlocks."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

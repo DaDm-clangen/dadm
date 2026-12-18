@@ -1,0 +1,27 @@
+[
+    {
+        "event_id": "overstimulation_disrupted_senses0",
+        "strings": [
+            "After m_c's bout of overstimulation, r_c0 has a long chat with {PRONOUN/m_c/object} about setting up some proper accommodations around the camp for {PRONOUN/m_c/poss} disrupted senses.",
+            "m_c feels so relieved when r_c0 talks with {PRONOUN/m_c/object} about whether {PRONOUN/m_c/subject} {VERB/m_c/need/needs} any other kind of accommodations after having been overstimulated."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "overstimulation_disrupted_senses1",
+        "strings": [
+            "Quietly, m_c goes to talk with {PRONOUN/m_c/poss} Clanmates about strategies to avoid getting too disruptively overstimulated in the future.",
+            "Even with the most annoying sources of overstimulation gone, m_c still feels on edge and knows that there's only so much {PRONOUN/m_c/subject} can do on {PRONOUN/m_c/poss} own about avoiding it."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

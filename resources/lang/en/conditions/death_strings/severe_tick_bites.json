@@ -1,0 +1,19 @@
+[
+    {
+        "event_id": "death_severe_tick_bites0",
+        "strings": [
+            "m_c was found cold and lifeless in {PRONOUN/m_c/poss} den this dawn. Complications from the tick bites claimed {PRONOUN/m_c/poss} life."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        },
+        "death": [
+            {
+                "cats": [
+                    "m_c"
+                ],
+                "history": "m_c died from severe tick bites."
+            }
+        ]
+    }
+]

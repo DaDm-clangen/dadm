@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "paralysis_episode_dizziness0",
+        "strings": [
+            "m_c explains to r_c0 how dizziness seems to have overtaken {PRONOUN/m_c/object} recently."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "paralysis_episode_dizziness1",
+        "strings": [
+            "m_c wonders if the dizziness that's been plaguing {PRONOUN/m_c/object} recently is to blame for {PRONOUN/m_c/poss} paralysis episode.",
+            "In trying to get up and push {PRONOUN/m_c/self} to walk sooner, m_c's made {PRONOUN/m_c/self} dizzy."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

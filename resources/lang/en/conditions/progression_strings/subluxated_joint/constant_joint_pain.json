@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "subluxated_joint_constant_joint_pain0",
+        "strings": [
+            "r_c0 sits m_c down for a talk when {PRONOUN/m_c/subject} {VERB/m_c/come/comes} complaining of joint pain again. The recent subluxation may have left behind lasting effects."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "subluxated_joint_constant_joint_pain1",
+        "strings": [
+            "m_c's subluxated joint is still feeling painful and the pain isn't showing any signs of fading.",
+            "The medicine cat tells m_c that the aching in {PRONOUN/m_c/poss} recently subluxated joint may be permanent."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

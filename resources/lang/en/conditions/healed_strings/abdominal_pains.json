@@ -1,0 +1,12 @@
+[
+    {
+        "event_id": "healed_abdominal_pains0",
+        "strings": [
+            "To m_c's immense relief, {PRONOUN/m_c/poss} abdominal pains have passed.",
+            "After so much suffering, m_c's abdominal pains are over."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

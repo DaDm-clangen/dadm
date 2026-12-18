@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "overstimulation_burning_light0",
+        "strings": [
+            "Talking with r_c0, m_c admits that aside from the overstimulation, {PRONOUN/m_c/poss} eyes have been hurting a lot every time {PRONOUN/m_c/subject} {VERB/m_c/go/goes} outside.",
+            "r_c0's noticed that m_c's overstimulation isn't the only thing bothering {PRONOUN/m_c/object}. After a gentle talk,   it's determined that m_c's been hiding issues with the burning light of the sun."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "overstimulation_burning_light1",
+        "strings": [
+            "m_c's overstimulation might have revealed that {PRONOUN/m_c/subject} {VERB/m_c/have/has} burning light."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

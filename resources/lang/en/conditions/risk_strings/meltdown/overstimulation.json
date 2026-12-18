@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "meltdown_overstimulation0",
+        "strings": [
+            "r_c0 realized that the cause of m_c's meltdown is overstimulation and moves {PRONOUN/m_c/object} to a less stimulating place."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "meltdown_overstimulation1",
+        "strings": [
+            "The cause of m_c's meltdown is overstimulation.",
+            "The Clan realizes that in order to prevent m_c from melting down like that again, they need to be more careful with how camp is managed."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

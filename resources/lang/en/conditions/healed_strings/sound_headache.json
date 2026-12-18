@@ -1,0 +1,13 @@
+[
+    {
+        "event_id": "healed_sound_headache0",
+        "strings": [
+            "m_c has found some quiet and {PRONOUN/m_c/poss} ears have stopped hurting so much.",
+            "m_c will never believe in silence, but this is close enough.",
+            "m_c has found a quiet corner of the camp and has decided that that is {PRONOUN/m_c/poss} corner. {PRONOUN/m_c/poss/CAP} headache has calmed down too."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

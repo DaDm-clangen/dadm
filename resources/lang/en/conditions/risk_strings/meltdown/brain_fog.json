@@ -1,0 +1,14 @@
+[
+    {
+        "event_id": "meltdown_brain_fog0",
+        "strings": [
+            "During {PRONOUN/m_c/poss} meltdown, m_c starts feeling numb. It's hard to think.",
+            "m_c's thoughts melt away as {PRONOUN/m_c/subject} {VERB/m_c/melt/melts} down.",
+            "Thoughts don't work anymore. m_c is too overwhelmed.",
+            "It's hard to think when m_c is so overwhelmed."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

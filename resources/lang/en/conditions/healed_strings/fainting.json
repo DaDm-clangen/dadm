@@ -1,0 +1,14 @@
+[
+    {
+        "event_id": "healed_fainting0",
+        "strings": [
+            "m_c has woken up with {PRONOUN/m_c/poss} friend beside {PRONOUN/m_c/object}.",
+            "m_c woke up after fainting.",
+            "m_c blinks awake on the ground.",
+            "m_c blinks awake where {PRONOUN/m_c/subject} {VERB/m_c/were/was}."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

@@ -1304,5 +1304,477 @@
             ],
             "3": []
         }
-    }   
+    },
+    "subluxated_joint": {
+        "tags": [],
+        "severity": "major",
+        "duration": 2,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {
+            "bruises": 0.3,
+            "sore": 0.4,
+            "joint_pain": 0.3
+        },
+        "progression": {
+            "constant_joint_pain": {
+                "chance": 0.05,
+                "when": "HEALED",
+                "allow_scar": false
+            }
+        },
+        "risks": {},
+        "treatment_strength": {
+            "1": [
+                "marigold",
+                "daisy"
+            ],
+            "2": [
+                "ragwort",
+                "juniper"
+            ],
+            "3": [
+                "poppy"
+            ]
+        }
+    },
+    "sound_headache": {
+        "tags": [],
+        "severity": "major",
+        "duration": 1,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {},
+        "progression": {},
+        "risks": {},
+        "treatment_strength": {
+            "1": [
+                "rosemary",
+                "poppy"
+            ],
+            "2": [
+                "juniper"
+            ],
+            "3": []
+        }
+    },
+    "acute_pain": {
+        "tags": [],
+        "severity": "major",
+        "duration": 3,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {},
+        "progression": {},
+        "risks": {},
+        "treatment_strength": {
+            "1": [
+                "poppy",
+                "dandelion"
+            ],
+            "2": [
+                "daisy"
+
+            ],
+            "3": [
+                "marigold",
+                "ragwort"
+            ]
+        }
+    },
+    "wrenched_claws": {
+        "tags": [],
+        "severity": "major",
+        "duration": 2,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {
+            "bruises": 0.2,
+            "sore": 0.2,
+            "joint_pain": 0.1
+        },
+        "progression": {
+            "declawed": {
+                "chance": 0.05,
+                "when": "HEALED",
+                "allow_scar": true
+            },
+            "recurring_shock": {
+                "chance": 0.02,
+                "when": "HEALED",
+                "allow_scar": false
+            }
+        },
+        "risks": {
+            "infection": 0.05
+        },
+        "treatment_strength": {
+            "1": [
+                "daisy"
+            ],
+            "2": [
+                "juniper",
+                "ragwort"
+            ],
+            "3": []
+        }
+    },
+    "sunblindness": {
+        "tags": [],
+        "severity": "major",
+        "duration": 2,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {},
+        "progression": {
+            "failing_eyesight": {
+                "chance": 0.02,
+                "when": "HEALED",
+                "allow_scar": false
+            },
+            "burning_light": {
+                "chance": 0.05,
+                "when": "HEALED",
+                "allow_scar": false
+            }
+        },
+        "risks": {},
+        "treatment_strength": {
+            "1": [
+                "moss"
+            ],
+            "2": [
+                "oak_leaves",
+                "juniper",
+                "ragwort"
+            ],
+            "3": [
+                "cobwebs",
+                "goldenrod",
+                "marigold",
+                "wild_garlic"
+            ]
+        }
+    },
+    "overstimulation": {
+        "tags": [],
+        "severity": "major",
+        "duration": 3,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {},
+        "progression": {
+            "burning_light": {
+                "chance": 0.02,
+                "when": "HEALED",
+                "allow_scar": false
+            },
+            "disrupted_senses": {
+                "chance": 0.07,
+                "when": "HEALED",
+                "allow_scar": false
+            }
+        },
+        "risks": {},
+        "treatment_strength": {
+            "1": [
+                "thyme",
+                "catmint"
+            ],
+            "2": [
+                "poppy"
+            ],
+            "3": [
+                "moss"
+            ]
+        }
+    },
+    "understimulation": {
+        "tags": [],
+        "severity": "major",
+        "duration": 3,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {},
+        "progression": {
+            "disrupted_senses": {
+                "chance": 0.05,
+                "when": "HEALED",
+                "allow_scar": false
+            }
+        },
+        "risks": {
+            "anxiety_attack": 0.1
+        },
+        "treatment_strength": {
+            "1": [
+                "thyme",
+                "catmint"
+            ],
+            "2": [
+                "poppy"
+            ],
+            "3": [
+                "moss"
+            ]
+        }
+    },
+    "fainting": {
+        "tags": [],
+        "severity": "major",
+        "duration": 1,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {
+            "scrapes": 0.1,
+            "bruises": 0.2,
+            "dizziness": 0.03,
+            "headache": 0.05
+        },
+        "progression": {},
+        "risks": {
+            "head_damage": 0.008
+        },
+        "treatment_strength": {
+            "1": [],
+            "2": [],
+            "3": []
+        }
+    },
+    "knee_locking": {
+        "tags": [],
+        "severity": "major",
+        "duration": 1,
+        "is_complication": false,
+        "mortality": {
+            "newborn": 0.0001,
+            "kitten": 0.0001,
+            "adolescent": 0.001,
+            "young_adult": 0.001,
+            "adult": 0.001,
+            "senior_adult": 0.001,
+            "senior": 0.01
+        },
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {
+            "scrapes": 0.1,
+            "bruises": 0.1,
+            "torn_pelt": 0.05
+        },
+        "progression": {},
+        "risks": {
+            "broken_bone": 0.01,
+            "head_damage": 0.01
+        },
+        "treatment_strength": {
+            "1": [
+                "moss"
+            ],
+            "2": [],
+            "3": []
+        }
+    },
+    "severe_tick_bites": {
+        "tags": [],
+        "severity": "major",
+        "duration": 2,
+        "is_complication": false,
+        "mortality": {
+            "newborn": 0.025,
+            "kitten": 0.025,
+            "adolescent": 0.02,
+            "young_adult": 0.017,
+            "adult": 0.017,
+            "senior_adult": 0.02,
+            "senior": 0.025
+        },
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {
+            "dizziness": 0.025
+        },
+        "progression": {
+            "paralyzed": {
+                "chance": 0.025,
+                "when": "HEALED",
+                "allow_scar": false
+            },
+            "intermittent_paralysis": {
+                "chance": 0.04,
+                "when": "HEALED",
+                "allow_scar": false
+            }
+        },
+        "risks": {
+            "infection": 0.025,
+            "spasms": 0.025,
+            "deer_tick_fever": 0.025,
+            "paralysis_episode": 0.05
+        },
+        "treatment_strength": {
+            "1": [
+                "plantain"
+            ],
+            "2": [
+                "comfrey",
+                "moss"
+            ],
+            "3": []
+        }
+    },
+    "meltdown": {
+        "tags": [],
+        "severity": "major",
+        "duration": 2,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {
+            "overstimulation": 0.033
+        },
+        "progression": {},
+        "risks": {
+            "stimming": 0.1,
+            "verbal_shutdown": 0.1,
+            "overstimulation": 0.033,
+            "understimulation": 0.033,
+            "brain_fog": 0.05
+        },
+        "treatment_strength": {
+            "1": [],
+            "2": [],
+            "3": []
+        }
+    },
+    "shutdown": {
+        "tags": [],
+        "severity": "major",
+        "duration": 2,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {
+            "understimulation": 0.033
+        },
+        "progression": {},
+        "risks": {
+            "stimming": 0.1,
+            "verbal_shutdown": 0.1,
+            "overstimulation": 0.033,
+            "understimulation": 0.033,
+            "brain_fog": 0.05
+        },
+        "treatment_strength": {
+            "1": [],
+            "2": [],
+            "3": []
+        }
+    },
+    "paralysis_episode": {
+        "tags": [],
+        "severity": "major",
+        "duration": 3,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {
+            "bruises": 0.05
+        },
+        "progression": {
+            "intermittent_paralysis": {
+                "chance": 0.02,
+                "when": "HEALED",
+                "allow_scar": false
+            },
+            "paralyzed": {
+                "chance": 0.0075,
+                "when": "HEALED",
+                "allow_scar": false
+            }
+        },
+        "risks": {
+            "sore": 0.05  ,
+            "dizziness": 0.04,
+            "phantom_pain": 0.025
+        },
+        "treatment_strength": {
+            "1": [
+                "juniper"
+            ],
+            "2": [
+                "daisy",
+                "ragwort"
+            ],
+            "3": [
+                "marigold"
+            ]
+        }
+    },
+    "abdominal_pains": {
+        "tags": [],
+        "severity": "major",
+        "duration": 3,
+        "is_complication": false,
+        "mortality": {
+            "newborn": 0.011,
+            "kitten": 0.011,
+            "adolescent": 0.011,
+            "young_adult": 0.0125,
+            "adult": 0.0125,
+            "senior_adult": 0.0133,
+            "senior": 0.014
+        },
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {},
+        "progression": {},
+        "risks": {},
+        "treatment_strength": {
+            "1": [
+                "fennel",
+                "chervil"
+            ],
+            "2": [
+                "poppy"
+            ],
+            "3": []
+        }
+    },
+    "faux_pregnant": {
+        "tags": [],
+        "severity": "major",
+        "duration": 2,
+        "is_complication": false,
+        "mortality": {},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {},
+        "progression": {},
+        "risks": {},
+        "treatment_strength": {
+            "1": [],
+            "2": [],
+            "3": []
+        }
+    }
 }

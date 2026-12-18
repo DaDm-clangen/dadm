@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "meltdown_stimming0",
+        "strings": [
+            "r_c0 tries to stop m_c from throwing {PRONOUN/m_c/self} into a tree, but a Clanmate that {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} close with stops {PRONOUN/r_c0/subject}. This is how m_c copes with being overwhelmed."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "meltdown_stimming1",
+        "strings": [
+            "During {PRONOUN/m_c/poss} meltdown, m_c starts kicking well-meaning, albeit slightly foolish Clanmates away. {PRONOUN/m_c/subject/CAP} {VERB/m_c/need/needs} to be alone for this.",
+            "m_c can't stop clawing; the ground, a rock, {PRONOUN/m_c/poss} nest, all of it gets scratched up because of {PRONOUN/m_c/poss} meltdown."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

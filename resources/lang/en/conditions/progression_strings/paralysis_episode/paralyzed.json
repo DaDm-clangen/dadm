@@ -1,0 +1,27 @@
+[
+    {
+        "event_id": "paralysis_episode_paralyzed0",
+        "strings": [
+            "r_c0 gently sits with m_c, giving {PRONOUN/m_c/object} company as {PRONOUN/m_c/subject} {VERB/m_c/process/processes} the fact that this episode of paralysis has become something more permanent."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "paralysis_episode_paralyzed1",
+        "strings": [
+            "As frustrating as it is, m_c is also relieved that now {PRONOUN/m_c/subject} won't have to worry so much about abruptly finding {PRONOUN/m_c/self} stuck with unresponsive hindlegs anymore.",
+            "m_c refuses to be pitied by {PRONOUN/m_c/poss} Clanmates for the paralysis.",
+            "This episode of paralysis has left m_c fully paralyzed."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

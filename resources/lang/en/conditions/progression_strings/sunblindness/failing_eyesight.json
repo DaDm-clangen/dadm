@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "sunblindness_failing_eyesight0",
+        "strings": [
+            "With much distress, m_c asks r_c0 why {PRONOUN/m_c/poss} eyesight only seems to be partially back. With a solemn shake of the head, r_c0 informs {PRONOUN/m_c/object} it looks like the temporary sunblindness might have damaged {PRONOUN/m_c/poss} eyes more than initially assumed.",
+            "r_c0 gently guides m_c around the camp, testing {PRONOUN/m_c/poss} eyesight together. It looks as though {PRONOUN/m_c/poss} eyesight might be failing."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "sunblindness_failing_eyesight1",
+        "strings": [
+            "m_c's sunblindness is gone, but {PRONOUN/m_c/subject} still {VERB/m_c/find/finds} {PRONOUN/m_c/self} squinting and struggling to see."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

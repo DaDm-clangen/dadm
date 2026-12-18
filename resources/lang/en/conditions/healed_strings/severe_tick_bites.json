@@ -1,0 +1,12 @@
+[
+    {
+        "event_id": "healed_severe_tick_bites0",
+        "strings": [
+            "m_c's tick bites have begun healing.",
+            "m_c is beginning to act more like {PRONOUN/m_c/self} again as their tick bites recover."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

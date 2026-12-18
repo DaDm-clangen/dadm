@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "severe_tick_bites_spasms0",
+        "strings": [
+            "Worryingly, m_c's limbs are beginning to spasm and jerk around. While {PRONOUN/m_c/subject} {VERB/m_c/attempt/attempts} to recover in the medicine den, r_c0 re-examines the removed ticks. {PRONOUN/r_c0/subject/CAP} {VERB/r_c0/have/has} to inform the Clan of the risk these ticks may pose."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "severe_tick_bites_spasms1",
+        "strings": [
+            "Alongside the tick bites, m_c has noticed that {PRONOUN/m_c/poss} limbs seem to have gained their own opinions on things.",
+            "m_c jerks around in {PRONOUN/m_c/poss} nest, awkwardly flailing a paw around without any real ability to stop it."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

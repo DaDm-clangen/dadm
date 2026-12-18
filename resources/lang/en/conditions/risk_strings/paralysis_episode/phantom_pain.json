@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "paralysis_episode_phantom_pain0",
+        "strings": [
+            "m_c complains loudly to r_c0 about the fire that {PRONOUN/m_c/subject} {VERB/m_c/feel/feels} all throughout {PRONOUN/m_c/poss} hindquarters."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "paralysis_episode_phantom_pain1",
+        "strings": [
+            "Quietly, m_c wishes that {PRONOUN/m_c/poss} paralysis episode would also prevent {PRONOUN/m_c/object} from feeling the ants under {PRONOUN/m_c/poss} skin.",
+            "Insistently, m_c says that someone has been tugging on {PRONOUN/m_c/poss} tail, {PRONOUN/m_c/subject} can feel it so clearly."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

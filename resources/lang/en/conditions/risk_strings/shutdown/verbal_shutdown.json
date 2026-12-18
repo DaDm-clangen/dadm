@@ -1,0 +1,14 @@
+[
+    {
+        "event_id": "shutdown_verbal_shutdown0",
+        "strings": [
+            "The world is too much for m_c, so {PRONOUN/m_c/subject} try to speak less to help that.",
+            "m_c can't speak anymore due to {PRONOUN/m_c/poss} shutdown.",
+            "m_c stops talking during {PRONOUN/m_c/poss} shutdown.",
+            "{PRONOUN/m_c/poss/CAP} Clanmates try to get a helpful word out of m_c, only to be greeted with nothing..."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

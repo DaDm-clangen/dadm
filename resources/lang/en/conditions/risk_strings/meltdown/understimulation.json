@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "meltdown_understimulation0",
+        "strings": [
+            "r_c0 realized that the cause of m_c's meltdown is understimulation and makes sure to talk to the deputy about giving {PRONOUN/m_c/object} more patrols to do."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "meltdown_understimulation1",
+        "strings": [
+            "m_c's Clanmates realize that they might need to take m_c off of guard duty to prevent {PRONOUN/m_c/object} from melting down again.",
+            "The cause of m_c's meltdown is understimulation."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

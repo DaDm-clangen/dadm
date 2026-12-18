@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": "understimulation_disrupted_senses0",
+        "strings": [
+            "After all the anxiety from being understimulated, m_c quietly talks to r_c0 about how difficult it is for {PRONOUN/m_c/object} to balance sensations.",
+            "r_c0 asks m_c if everything is alright. m_c tells {PRONOUN/r_c0/object} it's not and {PRONOUN/m_c/subject} {VERB/m_c/need/needs} more help to keep up sometimes."
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "medicine cat"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "understimulation_disrupted_senses1",
+        "strings": [
+            "More than a little bit off balance, m_c decides that {PRONOUN/m_c/subject} {VERB/m_c/need/needs} to talk more with the medicine cat about how {PRONOUN/m_c/poss} senses are difficult to manage."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]
